@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:getdeploying.com)",
+      "WebFetch(domain:semianalysis.com)",
+      "Artifact",
+      "Bash(cp *)",
+      "Bash(grep *)",
+      "Bash(sed *)",
+      "Bash(python3 *)",
+      "Bash(mkdir *)",
+      "Bash(wc *)"
+    ]
+  }
+}
